@@ -1,6 +1,6 @@
 <div align="center">
 
-# N I V L U M A
+<img src="https://cdn.vlcno.xyz/u/2EKhsl.png" alt="Nivluma" width="100%" />
 
 **Researching the infrastructure behind intelligent systems.**
 
@@ -38,6 +38,10 @@ Our research focuses on making large-scale inference more efficient, accessible,
 
 **Accessibility.** Explore what is possible beyond enterprise-scale hardware.
 
+## Licensing
+
+Our open-source research is released under the Apache 2.0 license, with applicable third-party notices and documented experimental limitations.
+
 ---
 
 <div align="center">
@@ -46,8 +50,6 @@ Our research focuses on making large-scale inference more efficient, accessible,
 
 Open research. Measurable results.
 
-Apache 2.0 · United States
-
-© 2026 Nivluma.
+© 2026 Nivluma. United States.
 
 </div>
