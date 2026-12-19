@@ -1,32 +1,53 @@
-# Nivluma
+<div align="center">
 
-Building research tools for efficient AI inference and distributed computing.
+# N I V L U M A
 
-Nivluma explores practical approaches to running large language models on memory-constrained hardware, with a focus on performance, numerical correctness, and reproducible research.
+**Researching the infrastructure behind intelligent systems.**
 
-## Open-source research
-
-| Project | Description |
-|---|---|
-| [Expert Cache Lab](https://github.com/Nivluma/expert-cache-lab) | MoE expert caching, residency, admission, and placement optimization. |
-| [Inference Oracle](https://github.com/Nivluma/inference-oracle) | Numerical verification and inference correctness testing. |
-| [Inference Feasibility](https://github.com/Nivluma/inference-feasibility) | Hardware, memory, and storage feasibility analysis. |
-| [RDMA Research Utils](https://github.com/Nivluma/rdma-research-utils) | Distributed communication analysis and hardware diagnostics. |
-| [Inference Quality Suite](https://github.com/Nivluma/inference-quality-suite) | Language model evaluation and quality benchmarking. |
-
-## Research areas
-
-- Efficient inference
-- Mixture-of-experts architectures
-- Distributed computing
-- Memory and storage optimization
-- Numerical verification
-- Reproducible experimentation
-
-Our open-source research projects are released under the Apache 2.0 license, with applicable third-party notices and documented experimental limitations.
-
----
+Efficient Inference · Distributed Computing · AI Systems Research
 
 [Website](https://nivluma.com) · [X](https://x.com/nivluma) · [Contact](mailto:hello@nivluma.com)
 
+</div>
+
+---
+
+## Research
+
+Nivluma investigates the computational, memory, and architectural constraints of modern artificial intelligence.
+
+Our research focuses on making large-scale inference more efficient, accessible, measurable, and reproducible across consumer and distributed hardware.
+
+## Open Source
+
+| Repository | Research Focus |
+| :--- | :--- |
+| [expert-cache-lab](https://github.com/Nivluma/expert-cache-lab) | Expert residency, caching, admission and placement |
+| [inference-oracle](https://github.com/Nivluma/inference-oracle) | Numerical correctness and inference verification |
+| [inference-feasibility](https://github.com/Nivluma/inference-feasibility) | Computational and memory feasibility |
+| [rdma-research-utils](https://github.com/Nivluma/rdma-research-utils) | Distributed communication and hardware analysis |
+| [inference-quality-suite](https://github.com/Nivluma/inference-quality-suite) | Model evaluation and quality benchmarking |
+
+## Research Principles
+
+**Efficiency.** Make better use of available compute.
+
+**Correctness.** Validate results against measurable evidence.
+
+**Reproducibility.** Document methods, dependencies, and limitations.
+
+**Accessibility.** Explore what is possible beyond enterprise-scale hardware.
+
+---
+
+<div align="center">
+
+**NIVLUMA RESEARCH**
+
+Open research. Measurable results.
+
+Apache 2.0 · United States
+
 © 2026 Nivluma.
+
+</div>
